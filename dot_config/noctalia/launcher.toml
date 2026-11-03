@@ -59,7 +59,6 @@ grid = false
 
 [[shell.session.actions]]
 action = "shutdown"
-variant = "destructive"
 countdown_seconds = 3
 
 [[shell.session.actions]]
