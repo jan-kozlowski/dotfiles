@@ -1,4 +1,18 @@
 {
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "dock": "left",
+  },
   "use_system_prompts": false,
   "use_system_path_prompts": false,
   "ui_font_family": "JetBrainsMono Nerd Font",
@@ -18,8 +32,7 @@
     "dark": "Noctalia Dark",
   },
   "diagnostics": { "button": true },
-  "terminal": { "font_family": ".ZedMono",
-                "button": false },
+  "terminal": { "font_family": ".ZedMono", "button": false },
   "status_bar": {
     "show_active_file": false,
     "line_endings_button": false,
@@ -37,8 +50,12 @@
     "rust-analyzer": {
       "initialization_options": { "check": { "command": "clippy" } },
     },
+    "nil": {
+      "settings": {
+        "nix": {
+          "flake": { "autoArchive": true },
+        }
+      },
+    },
   },
-  // "experimental.theme_overrides": {
-  //   "title_bar.inactive_background": "#000000"
-  // }
 }
