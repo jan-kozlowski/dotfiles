@@ -25,3 +25,6 @@ hl.monitor({
     position = "0x0",
     scale    = 1.25,
 })
+
+hl.workspace_rule({ workspace = "1", monitor = "desc:iiyama Corporation PL2530H", default = true })
+hl.workspace_rule({ workspace = "2", monitor = "desc:LG Electronics LG ULTRAGEAR", default = true })

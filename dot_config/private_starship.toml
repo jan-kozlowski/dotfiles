@@ -2,22 +2,9 @@
 
 format = """
 $status\
-$cmd_duration\
 $directory\
-$character"""
-
-# ── OS icon ─────────────────────────────────────────────────────────────────
-[os]
-format = '[ $symbol ]($style)'
-style   = "bold prev_fg inverted"
-disabled = false
-
-# ── Execution time ──────────────────────────────────────────────────────────
-[cmd_duration]
-format            = "[ $duration ]($style)"
-style             = "bold prev_fg"
-min_time          = 0       # show always
-show_milliseconds = true
+$cmd_duration\
+"""
 
 # ── Exit status ─────────────────────────────────────────────────────────────
 [status]
@@ -32,10 +19,23 @@ disabled          = false
 # ── Directory (second line, agnoster-short max 3 dirs) ───────────────────────
 [directory]
 format = '[ $path ]($style)'
-style   = "bold prev_fg inverted"
+style   = "bold prev_fg"
 disabled = false
 truncate_to_repo = false
 truncation_length = 0
+
+# ── Execution time ──────────────────────────────────────────────────────────
+[cmd_duration]
+format            = "[ $duration ]($style)[ ](bold prev_fg)"
+style             = "bold prev_fg inverted"
+min_time          = 0       # show always
+show_milliseconds = true
+
+# ── OS icon ─────────────────────────────────────────────────────────────────
+[os]
+format = '[$symbol ]($style)'
+style   = "bold prev_fg"
+disabled = false
 
 # ── Prompt character (third line) ────────────────────────────────────────────
 [character]
